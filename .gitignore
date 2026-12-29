@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.bak
+*.swp
+.venv/
+venv/
+settings.local.json
+*.pem
+*.key
+settings.json
+state.json
+metrics.json
+backups/
+*.local
